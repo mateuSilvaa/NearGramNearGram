@@ -1,0 +1,25 @@
+openapi: 3.0.3
+info:
+  title: NearGram Core API (stub)
+  version: 1.0.0
+servers:
+  - url: http://localhost:4000
+paths:
+  /auth/register:
+    post:
+      summary: Register user
+  /auth/login:
+    post:
+      summary: Login
+  /media/presign:
+    post:
+      summary: Presign upload
+  /posts:
+    post:
+      summary: Create post
+  /users/nearby:
+    get:
+      summary: Nearby users
+  /messages:
+    post:
+      summary: Send message
